@@ -2,6 +2,12 @@
 
 An AI-powered Movie Recommendation System built using Machine Learning and Streamlit.
 
+## 🌐 Live Demo
+
+🚀 **Web App:** https://ai-movie-recommendation-system-peijqwhoqdvlhvh5d5j67.streamlit.app
+
+---
+
 ## Features
 
 - 🎬 Content-Based Movie Recommendation
